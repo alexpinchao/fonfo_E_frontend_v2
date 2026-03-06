@@ -1,65 +1,67 @@
-import Image from "next/image";
+import React from 'react';
+import { ColorPalette } from '../components/ui/ColorPalette';
 
 export default function Home() {
+  // 1. Datos de Colores (Brand y Feedback)
+  const projectColors = {
+    brand: [
+      { semanticName: 'primary', description: 'lime', hex: '#39A900', rgb: 'rgb(57, 169, 0)', shade: '500', contrastWhite: '6.85 AAA', contrastBlack: '3.07' },
+      { semanticName: 'secondary', description: 'celeste', hex: '#00CCCC', rgb: 'rgb(0, 204, 204)', shade: '500', contrastWhite: '3.08 AAA', contrastBlack: '6.84' },
+      { semanticName: 'tertiary', description: 'cerulean-blue', hex: '#002030', rgb: 'rgb(0, 32, 48)', shade: '800', contrastWhite: '17.38 AAA', contrastBlack: '1.20' },
+      { semanticName: 'corporate', description: 'green', hex: '#007832', rgb: 'rgb(0, 120, 50)', shade: '500', contrastWhite: '5.60 AAA', contrastBlack: '3.75' },
+      { semanticName: 'gov.co', description: 'azul cobalt', hex: '#004884', rgb: 'rgb(0, 72, 132)', shade: '500', contrastWhite: '8.84 AAA', contrastBlack: '2.37' },
+    ],
+    feedback: [
+      { semanticName: 'success', description: 'lime', hex: '#39A900', rgb: 'rgb(57, 169, 0)', shade: '500', contrastWhite: '6.85 AAA', contrastBlack: '3.07' },
+      { semanticName: 'danger', description: 'Red', hex: '#FF1F1F', rgb: 'rgb(255, 31, 31)', shade: '500', contrastWhite: '3.81 AA', contrastBlack: '5.47' },
+      { semanticName: 'warning', description: 'yellowrange', hex: '#FDC300', rgb: 'rgb(253, 195, 0)', shade: '500', contrastWhite: '1.87', contrastBlack: '10.90 AAA' },
+      { semanticName: 'info', description: 'celeste', hex: '#00CCCC', rgb: 'rgb(0, 204, 204)', shade: '500', contrastWhite: '3.08 AAA', contrastBlack: '6.84' },
+    ],
+  };
+
+  // 2. Datos de Tipografía (Basados en tu imagen)
+  const projectTypography = [
+    { name: 'Heading / 1', weight: 800, size: '48px' },
+    { name: 'Heading / 2', weight: 800, size: '36px' },
+    { name: 'Heading / 3', weight: 700, size: '24px' },
+    { name: 'Heading / 4', weight: 700, size: '20px' },
+    { name: 'Body / Large', weight: 400, size: '18px' },
+    { name: 'Body / Base', weight: 400, size: '16px' },
+    { name: 'Body / Small', weight: 400, size: '14px' },
+    { name: 'Label / Large', weight: 700, size: '18px' },
+    { name: 'Label / Base', weight: 700, size: '16px' },
+    { name: 'Label / Small', weight: 700, size: '14px' },
+  ];
+
+  // 3. Datos de Espaciado (Escala de 8px)
+  const projectSpacing = [
+    { name: 'Small (Pequeño)', value: '8px' },
+    { name: 'Medium (Mediano)', value: '16px' },
+    { name: 'Large (Grande)', value: '32px' },
+    { name: 'X-Large (Extra Grande)', value: '48px' },
+  ];
+
+  // 4. Renderizado de la página
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+    <main style={{ minHeight: '100vh', backgroundColor: '#F8F9FA' }}>
+      
+      {/* Cabecera de la página */}
+      <div style={{ padding: '32px 40px', backgroundColor: '#ffffff', borderBottom: '1px solid #E0E0E0' }}>
+        <h1 style={{ margin: 0, fontFamily: 'Inter, sans-serif', color: '#002030', fontSize: '32px', fontWeight: 800 }}>
+          Mi Sistema de Diseño Global
+        </h1>
+        <p style={{ margin: '8px 0 0 0', color: '#666', fontFamily: 'Inter, sans-serif', fontSize: '16px' }}>
+          Entorno de Next.js — Puerto 3000
+        </p>
+      </div>
+      
+      {/* Inserción del componente principal */}
+      <ColorPalette 
+        colors={projectColors} 
+        typography={projectTypography} 
+        spacing={projectSpacing} 
+      />
+      
+    </main>
   );
 }
