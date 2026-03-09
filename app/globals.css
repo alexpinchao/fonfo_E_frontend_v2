@@ -1,5 +1,20 @@
 @import "tailwindcss";
 
+@theme {
+  /* --- Brand Colors --- */
+  --color-brand-primary: #39A900;
+  --color-brand-secondary: #00CCCC;
+  --color-brand-tertiary: #002030;
+  --color-brand-corporate: #007832;
+  --color-brand-govco: #004884;
+
+  /* --- Feedback Colors --- */
+  --color-feedback-success: #39A900;
+  --color-feedback-danger: #FF1F1F;
+  --color-feedback-warning: #FDC300;
+  --color-feedback-info: #00CCCC;
+}
+
 :root {
   --background: #ffffff;
   --foreground: #171717;

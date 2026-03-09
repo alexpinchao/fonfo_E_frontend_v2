@@ -11,7 +11,7 @@ export default meta;
 type Story = StoryObj<typeof ColorPalette>;
 
 export const ProfessionalTheme: Story = {
-  name: 'Tema Profesional (Datos Reales)',
+  name: 'Tema Fondo Empr (Datos casi reales)',
   args: {
     colors: {
       "brand": [{
@@ -90,7 +90,7 @@ export const ProfessionalTheme: Story = {
         "contrastBlack": "6.84"
       }]
     },
-    // Mantendremos datos básicos para tipografía y espaciado
+    // datos básicos para tipografía y espaciado
     typography: [
       { name: 'Heading / 1', weight: 800, size: '48px' }, // Muy grande y extra negrita
       { name: 'Heading / 2', weight: 800, size: '36px' }, // Grande y extra negrita
@@ -109,7 +109,7 @@ export const ProfessionalTheme: Story = {
       { name: 'Small (Pequeño)', value: '8px' },
       { name: 'Medium (Mediano)', value: '16px' },
       { name: 'Large (Grande)', value: '32px' },
-      { name: 'X-Large (Extra Grande)', value: '48px' }, // Te agrego uno extra para que notes más el contraste
+      { name: 'X-Large (Extra Grande)', value: '48px' }, 
     ],
   },
 };

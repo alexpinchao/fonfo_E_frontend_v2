@@ -1,6 +1,8 @@
 import React from 'react';
 import { ColorPalette } from '../components/ui/ColorPalette';
 
+import { Button } from '../components/ui/ButtonInteracive'; // <-- ¡Importamos nuestro nuevo botón!
+
 export default function Home() {
   // 1. Datos de Colores (Brand y Feedback)
   const projectColors = {
@@ -19,7 +21,7 @@ export default function Home() {
     ],
   };
 
-  // 2. Datos de Tipografía (Basados en tu imagen)
+  // 2. Datos de Tipografía
   const projectTypography = [
     { name: 'Heading / 1', weight: 800, size: '48px' },
     { name: 'Heading / 2', weight: 800, size: '36px' },
@@ -62,6 +64,37 @@ export default function Home() {
         spacing={projectSpacing} 
       />
       
+
+      {/* --- NUEVA SECCIÓN: PRUEBA DE COMPONENTES INTERACTIVOS --- */}
+      <div className="px-10 mt-12">
+        <h2 className="text-xl text-gray-400 font-normal mb-8 uppercase tracking-wider">
+          Componentes Interactivos
+        </h2>
+        
+        <div className="bg-white p-12 rounded-2xl shadow-[0_4px_20px_rgba(0,0,0,0.08)] flex flex-col gap-10 w-fit">
+          
+          {/* Fila 1: Variantes de Botones */}
+          <div>
+            <h3 className="text-[#002030] font-bold mb-4">Variantes</h3>
+            <div className="flex items-center gap-6">
+              <Button variant="primary">Primary Button</Button>
+              <Button variant="secondary">Secondary Button</Button>
+              <Button variant="danger">Danger Button</Button>
+            </div>
+          </div>
+
+          {/* Fila 2: Tamaños de Botones */}
+          <div>
+            <h3 className="text-[#002030] font-bold mb-4">Tamaños (Primary)</h3>
+            <div className="flex items-center gap-6">
+              <Button variant="primary" size="small">Small</Button>
+              <Button variant="primary" size="medium">Medium</Button>
+              <Button variant="primary" size="large">Large</Button>
+            </div>
+          </div>
+
+        </div>
+      </div>
     </main>
   );
 }

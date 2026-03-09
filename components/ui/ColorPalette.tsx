@@ -1,6 +1,6 @@
 import React from 'react';
 
-// 1. Definimos una interfaz mucho más detallada para cada color
+// 1. Definimos una interfaz detallada para cada color
 export interface DetailedColorItem {
   semanticName: string; // Ej: "primary", "success"
   description: string;  // Ej: "lime", "celeste"
@@ -23,7 +23,7 @@ export interface SpacingItem {
 }
 
 export interface ColorPaletteProps {
-  // Ahora aceptamos un objeto con diferentes categorías de colores
+  // acepta un objeto con diferentes categorías de colores
   colors: {
     brand: DetailedColorItem[];
     feedback: DetailedColorItem[];
@@ -41,7 +41,7 @@ const ColorCard: React.FC<{ color: DetailedColorItem }> = ({ color }) => {
       borderRadius: '16px',
       padding: '24px',
       boxShadow: '0 4px 20px rgba(0,0,0,0.08)',
-      fontFamily: 'Inter, sans-serif', // Asegúrate de tener una fuente similar cargada
+      fontFamily: 'Inter, sans-serif',
       boxSizing: 'border-box',
     }}>
       {/* Nombres */}
@@ -146,8 +146,8 @@ export const ColorPalette: React.FC<ColorPaletteProps> = ({ colors, typography, 
         ))}
       </div>
 
-      {/* Mantendremos las secciones de tipografía y espaciado simples,
-          centrándonos en el diseño de tarjetas de color solicitado */}
+      {/*secciones de tipografía y espaciado simples,
+          */}
       <h2 style={{ fontSize: '18px', color: '#B0B0B0', fontWeight: 400, marginBottom: '24px', marginTop: '60px' }}>
         Typography
       </h2>
@@ -170,7 +170,7 @@ export const ColorPalette: React.FC<ColorPaletteProps> = ({ colors, typography, 
             <span style={{
               fontSize: type.size,
               fontWeight: type.weight,
-              color: '#002030', // Azul oscuro (Cerulean-blue de tu paleta)
+              color: '#002030', // Azul oscuro (Cerulean-blue de la paleta)
               margin: 0,
               lineHeight: 1
             }}>
@@ -214,14 +214,14 @@ export const ColorPalette: React.FC<ColorPaletteProps> = ({ colors, typography, 
             <div style={{
               width: space.value,
               height: space.value,
-              backgroundColor: '#00CCCC', // Usamos el color celeste (secondary) de tu paleta
+              backgroundColor: '#00CCCC', // Usamos el color celeste (secondary) de la paleta
               borderRadius: '4px',
               opacity: 0.8
             }} />
           </div>
         ))}
       </div>
-      {/* ... (puedes mantener el código de renderizado anterior aquí para tipografía y espaciado) */}
+      {/* ... para agregar otras cosas XD*/}
     </div>
   );
 };

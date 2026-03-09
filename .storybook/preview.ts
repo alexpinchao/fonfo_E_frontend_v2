@@ -1,4 +1,5 @@
 import type { Preview } from '@storybook/nextjs'
+import '../app/globals.css'; //para leer tailwibd 
 
 const preview: Preview = {
   parameters: {
