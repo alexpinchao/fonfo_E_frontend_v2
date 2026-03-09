@@ -2,6 +2,8 @@ import React from 'react';
 import { ColorPalette } from '../components/ui/ColorPalette';
 
 import { Button } from '../components/ui/ButtonInteracive'; // <-- ¡Importamos nuestro nuevo botón!
+import { Card } from '@/components/ui/Card';
+
 
 export default function Home() {
   // 1. Datos de Colores (Brand y Feedback)
@@ -80,6 +82,7 @@ export default function Home() {
               <Button variant="primary">Primary Button</Button>
               <Button variant="secondary">Secondary Button</Button>
               <Button variant="danger">Danger Button</Button>
+              <Button variant="govco">Govco Button</Button>
             </div>
           </div>
 
@@ -94,7 +97,42 @@ export default function Home() {
           </div>
 
         </div>
+      
+
+        {/* Bloque de Tarjetas */}
+          <div>
+            <h3 className="text-[#002030] font-bold mb-6 text-xl">Tarjetas (Cards)</h3>
+            <div className="flex flex-wrap gap-8 items-start">
+              
+              {/* Ejemplo 1: Tarjeta con Imagen (Producto) */}
+              <Card
+                imageSrc="https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=400&auto=format&fit=crop"
+                imageAlt="Reloj inteligente minimalista"
+                title="Smartwatch v4"
+                description="Experimenta el futuro en tu muñeca. Pantalla AMOLED, seguimiento de salud y batería de 14 días."
+                footerAction={
+                  <div className="flex items-center justify-between gap-4">
+                    <span className="text-2xl font-extrabold text-[#002030]">$199.99</span>
+                    <Button variant="primary" size="small">Comprar</Button>
+                  </div>
+                }
+              />
+
+              {/* Ejemplo 2: Tarjeta sin Imagen (Informativa) */}
+              <Card
+                title="Aviso Importante"
+                description="Se ha programado un mantenimiento para el próximo domingo a las 02:00 AM. Agradecemos su comprensión."
+                footerAction={
+                  <Button variant="govco" size="medium" className="w-full">
+                    Entendido
+                  </Button>
+                }
+              />
+
+            </div>
+          </div>
       </div>
+
     </main>
   );
 }

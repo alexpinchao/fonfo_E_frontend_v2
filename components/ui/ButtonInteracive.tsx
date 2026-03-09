@@ -2,7 +2,7 @@ import React from 'react';
 
 export interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
   /** El estilo visual del botón */
-  variant?: 'primary' | 'secondary' | 'danger';
+  variant?: 'primary' | 'secondary' | 'danger' | 'govco';
   /** El tamaño del botón */
   size?: 'small' | 'medium' | 'large';
   /** Texto del botón */
@@ -24,6 +24,7 @@ export const Button = ({
     primary: "bg-brand-primary text-white hover:opacity-90",
     secondary: "bg-brand-tertiary text-white hover:opacity-90",
     danger: "bg-feedback-danger text-white hover:opacity-90",
+    govco: "bg-brand-govco text-white hover:opacity-90"
   };
 
   // Clases dinámicas para el tamaño
