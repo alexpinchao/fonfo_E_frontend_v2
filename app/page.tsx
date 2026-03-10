@@ -8,9 +8,20 @@ import { Card } from '@/components/ui/Card';
 import { HeroSkeleton } from '@/components/sections/HeroSkeleton';
 import { NewsSkeleton } from '@/components/sections/NewsSkeleton';
 
+//esto es para error y reintento
+import { revalidatePath } from 'next/cache';
+import { ErrorMessage } from '@/components/ui/ErrorMessage';
+
 // 1. SIMULAMOS UN COMPONENTE ASÍNCRONO PARA EL HERO (Tarda 3.5 segundos en cargar)
 async function HeroSection() {
-  await new Promise((resolve) => setTimeout(resolve, 2000));
+
+  try{
+    await new Promise((resolve) => setTimeout(resolve, 2000));
+
+    // Simulamos que la petición falla el 50% de las veces para poder ver el error
+    const hasError = Math.random() > 0.5; 
+    if (hasError) throw new Error("No pudimos cargar la información del banner principal.");
+
   return (
     <section className="w-full max-w-7xl mx-auto px-6 mt-8">
       <div className="w-full h-[400px] md:h-[500px] bg-brand-govco rounded-3xl flex flex-col justify-center px-8 md:px-16 text-white shadow-lg">
@@ -20,11 +31,30 @@ async function HeroSection() {
       </div>
     </section>
   );
+} catch (error: any){
+  // Server Action para reintentar (Recarga los datos de esta ruta en el servidor)
+    const retryAction = async () => {
+      "use server";
+      revalidatePath("/");
+    };
+
+    return (
+      <section className="w-full max-w-7xl mx-auto px-6 mt-8">
+        <ErrorMessage message={error.message} onRetry={retryAction} />
+      </section>
+    );
+  }
 }
 
 // 2. SIMULAMOS UN COMPONENTE ASÍNCRONO PARA LAS NOTICIAS (Tarda 5 segundos)
 async function NewsSection() {
-  await new Promise((resolve) => setTimeout(resolve, 3500));
+
+  try {
+    await new Promise((resolve) => setTimeout(resolve, 3500));
+
+    const hasError = Math.random() > 0.5;
+    if (hasError) throw new Error("Error de conexión al cargar las últimas noticias de Fondo Emprender.");
+
   return (
     <section className="max-w-7xl mx-auto px-6 py-16 w-full">
       <h2 className="text-3xl font-extrabold text-[#002030] mb-10">Últimas Noticias</h2>
@@ -38,6 +68,18 @@ async function NewsSection() {
       </div>
     </section>
   );
+}catch (error: any ){
+  const retryAction = async () => {
+      "use server";
+      revalidatePath("/");
+    };
+
+    return (
+      <section className="max-w-7xl mx-auto px-6 py-16 w-full">
+        <ErrorMessage message={error.message} onRetry={retryAction} />
+      </section>
+    );
+  }
 }
 
 // 3. PÁGINA PRINCIPAL
