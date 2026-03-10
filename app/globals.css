@@ -13,6 +13,16 @@
   --color-feedback-danger: #FF1F1F;
   --color-feedback-warning: #FDC300;
   --color-feedback-info: #00CCCC;
+
+  /* --- Sistema Tipográfico (Tamaños) --- */
+  --text-heading-1: 48px;
+  --text-heading-2: 36px;
+  --text-heading-3: 24px;
+  --text-heading-4: 20px;
+  
+  --text-body-large: 18px;
+  --text-body-base: 16px;
+  --text-body-small: 14px;
 }
 
 :root {

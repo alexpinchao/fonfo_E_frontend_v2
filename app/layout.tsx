@@ -4,6 +4,8 @@ import "./globals.css";
 
 import { SkipToContent } from "@/components/ui/SkipToContent";
 import React from "react";
+import { Header } from "@/components/layout/Header";
+
 
 // 1. configuracion de fuentes
 const inter = Inter({
@@ -15,7 +17,7 @@ const inter = Inter({
 //2.configuracion de metadatos dinamicos
 export const metadata: Metadata = {
   title: {
-    template: "%s | Fondo Emprender", // Permite títulos dinámicos como "Becas | Fondo Educar"
+    template: "%s | Fondo Emprender", // Permite títulos dinámicos como "Becas | Fondo Emprender"
     default: "Fondo Emprender - Construyendo tu futuro", // Título si la página no define uno
   },
   description: "El Fondo Emprender del SENA impulsa la c​reación de empresas y la generaci​ón de empleo en Colombia mediante la financiación de capital semilla, el cual es condonable al cumplir las metas establecidas en el plan de negocio.",
@@ -36,6 +38,7 @@ export default function RootLayout({
         <SkipToContent />
 
         {/* Aquí va <Header /> del compa */}
+        <Header />
 
         {/* 4. Contenedor principal con el ID para el SkipToContent */}
         <main id="main-content" className="flex-grow flex flex-col">
