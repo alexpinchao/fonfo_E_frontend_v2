@@ -85,25 +85,25 @@ async function NewsSection() {
 }
 
 // 3. PÁGINA PRINCIPAL
-// export default function Home() {
-//   return (
-//     <div className="min-h-screen bg-gray-50 pb-20">
+export default function Home() {
+  return (
+    <div className="min-h-screen bg-gray-50 pb-20">
       
-//       {/* Envolvemos la sección Hero real en Suspense. 
-//           Mientras carga, muestra HeroSkeleton */}
-//       <Suspense fallback={<HeroSkeleton />}>
-//         <HeroSection />
-//       </Suspense>
+      {/* Envolvemos la sección Hero real en Suspense. 
+          Mientras carga, muestra HeroSkeleton */}
+      <Suspense fallback={<HeroSkeleton />}>
+        <HeroSection />
+      </Suspense>
 
-//       {/* Envolvemos la sección de Noticias en otro Suspense independiente. 
-//           Esto permite que el Hero se muestre primero sin esperar a las noticias */}
-//       <Suspense fallback={<NewsSkeleton />}>
-//         <NewsSection />
-//       </Suspense>
+      {/* Envolvemos la sección de Noticias en otro Suspense independiente. 
+          Esto permite que el Hero se muestre primero sin esperar a las noticias */}
+      <Suspense fallback={<NewsSkeleton />}>
+        <NewsSection />
+      </Suspense>
 
-//     </div>
-//   );
-// }
+    </div>
+  );
+}
 
 // Creamos una interfaz para decirle a TypeScript qué forma tiene la respuesta
 interface HealthCheckResponse {
@@ -111,29 +111,29 @@ interface HealthCheckResponse {
   version: string;
 }
 
-export default async function TestPage() {
-  try {
-    // Usamos nuestra nueva función. Nota cómo le pasamos el tipo <HealthCheckResponse>
-    const data = await fetchApi<HealthCheckResponse>('/health', {
-      method: 'GET',
-      // Si quisieras evitar el caché en Next.js App Router:
-      // cache: 'no-store' 
-    });
+// export default async function TestPage() {
+//   try {
+//     // Usamos nuestra nueva función. Nota cómo le pasamos el tipo <HealthCheckResponse>
+//     const data = await fetchApi<HealthCheckResponse>('/health', {
+//       method: 'GET',
+//       // Si quisieras evitar el caché en Next.js App Router:
+//       // cache: 'no-store' 
+//     });
 
-    return (
-      <div className="p-10 text-center">
-        <h1 className="text-2xl font-bold text-green-600">¡Conexión Exitosa!</h1>
-        <p>El backend respondió con estado: {data.status} (v{data.version})</p>
-      </div>
-    );
-  } catch (error: any) {
-    return (
-      <div className="p-10 text-center text-red-600 font-bold">
-        Error conectando al backend: {error.message}
-      </div>
-    );
-  }
-}
+//     return (
+//       <div className="p-10 text-center">
+//         <h1 className="text-2xl font-bold text-green-600">¡Conexión Exitosa!</h1>
+//         <p>El backend respondió con estado: {data.status} (v{data.version})</p>
+//       </div>
+//     );
+//   } catch (error: any) {
+//     return (
+//       <div className="p-10 text-center text-red-600 font-bold">
+//         Error conectando al backend: {error.message}
+//       </div>
+//     );
+//   }
+// }
 // export default function Home() {
 //   // 1. Datos de Colores (Brand y Feedback)
 //   const projectColors = {
