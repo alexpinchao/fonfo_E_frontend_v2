@@ -5,7 +5,7 @@ import "./globals.css";
 import { SkipToContent } from "@/components/ui/SkipToContent";
 import React from "react";
 import { Header } from "@/components/layout/Header";
-
+import { AuthProvider } from "@/components/providers/AuthProvider";
 
 // 1. configuracion de fuentes
 const inter = Inter({
@@ -42,7 +42,9 @@ export default function RootLayout({
 
         {/* 4. Contenedor principal con el ID para el SkipToContent */}
         <main id="main-content" className="flex-grow flex flex-col">
+          <AuthProvider>
           {children}
+          </AuthProvider>
         </main>
 
         {/* Aquí va <Footer /> del otro compa*/}
