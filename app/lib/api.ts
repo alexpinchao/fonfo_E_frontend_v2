@@ -1,5 +1,5 @@
 // Obtenemos la URL base de las variables de entorno
-const API_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:3002';
+const API_URL = process.env.NEXT_PUBLIC_API_URL || 'http://127.0.0.1:8080';
 
 /**
  * 1. Función para unificar el parsing de JSON y validar la respuesta HTTP
