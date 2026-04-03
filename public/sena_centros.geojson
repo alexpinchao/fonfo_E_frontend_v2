@@ -1,0 +1,485 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.568755,
+          6.300998
+        ]
+      },
+      "properties": {
+        "nombre": "CENTRO DE TECNOLOGÍA DE LA MANUFACTURA AVANZADA",
+        "direccion": "Diag. 104 No. 69 - 120 El Pedregal Medellín",
+        "zona": "Zona Andina",
+        "departamento": "Antioquia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.567752,
+          6.3036589
+        ]
+      },
+      "properties": {
+        "nombre": "CENTRO PARA EL DESARROLLO DEL HÁBITAT Y LA CONSTRUCCIÓN",
+        "direccion": "Diag. 104 No. 69 - 120 El Pedregal Medellín",
+        "zona": "Zona Andina",
+        "departamento": "Antioquia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.605933,
+          6.181057
+        ]
+      },
+      "properties": {
+        "nombre": "CENTRO TECNOLÓGICO DEL MOBILIARIO",
+        "direccion": "Calle 63 No. 58B - 03 Itagüí - Calatrava Itagüí",
+        "zona": "Zona Andina",
+        "departamento": "Antioquia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.63103340000004,
+          7.890471599999998
+        ]
+      },
+      "properties": {
+        "nombre": "COMPLEJO TECNOLÓGICO AGROINDUSTRIAL, PECUARIO Y TURÍSTICO",
+        "direccion": "Apartadó, Antioquia",
+        "zona": "Zona Andina",
+        "departamento": "Antioquia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.14041599999997,
+          6.537713700000026
+        ]
+      },
+      "properties": {
+        "nombre": "COMPLEJO TECNOLÓGICO MINERO AGROEMPRESARIAL",
+        "direccion": "Calle 18 No. 17 - 61 Cisneros",
+        "zona": "Zona Andina",
+        "departamento": "Antioquia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.568755,
+          6.300998
+        ]
+      },
+      "properties": {
+        "nombre": "CENTRO TEXTIL Y DE GESTIÓN INDUSTRIAL",
+        "direccion": "Diag. 104 No. 69 - 120 El Pedregal Medellín",
+        "zona": "Zona Andina",
+        "departamento": "Antioquia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.8269444444444,
+          6.55444444444444
+        ]
+      },
+      "properties": {
+        "nombre": "COMPLEJO TECNOLÓGICO TURÍSTICO Y AGROINDUSTRIAL DEL OCCIDENTE ANTIOQUEÑO",
+        "direccion": "Cl. 11 #12-92, Santafé de Antioquia, Antioquia, Colombia",
+        "zona": "Zona Andina",
+        "departamento": "Antioquia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.8066666666667,
+          7.59361111111111
+        ]
+      },
+      "properties": {
+        "nombre": "CENTRO DE FORMACIÓN MINERO AMBIENTAL EL BAGRE",
+        "direccion": "Los Comodatos de Arriba, Via Zaragoza, El Bagre, Colombia",
+        "zona": "Zona Andina",
+        "departamento": "Antioquia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.1930555555556,
+          7.98138888888889
+        ]
+      },
+      "properties": {
+        "nombre": "COMPLEJO TECNOLÓGICO PARA LA GESTIÓN AGROEMPRESARIAL",
+        "direccion": "Transv. 16 No. 33 - 102 Caucasia",
+        "zona": "Zona Andina",
+        "departamento": "Antioquia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.091875,
+          4.61647
+        ]
+      },
+      "properties": {
+        "nombre": "CENTRO DE DISEÑO Y METROLOGÍA",
+        "direccion": "Calle 15 No. 31 - 42 Torre Occidental Bogotá",
+        "zona": "Zona Andina",
+        "departamento": "Distrito capital"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0811111111111,
+          4.61111111111111
+        ]
+      },
+      "properties": {
+        "nombre": "CENTRO DE ELECTRICIDAD, ELECTRÓNICA Y TELECOMUNICACIONES",
+        "direccion": "Bogotá",
+        "zona": "Zona Andina",
+        "departamento": "Distrito capital"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0661111111111,
+          4.63111111111111
+        ]
+      },
+      "properties": {
+        "nombre": "CENTRO DE FORMACIÓN DE TALENTO HUMANO EN SALUD",
+        "direccion": "Kra. 6 No. 45 - 52 Bogotá",
+        "zona": "Zona Andina",
+        "departamento": "Distrito capital"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0761111111111,
+          4.60111111111111
+        ]
+      },
+      "properties": {
+        "nombre": "CENTRO DE GESTIÓN ADMINISTRATIVA",
+        "direccion": "Av. Caracas No. 13 - 80 Bogotá",
+        "zona": "Zona Andina",
+        "departamento": "Distrito capital"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0611111111111,
+          4.64111111111111
+        ]
+      },
+      "properties": {
+        "nombre": "CENTRO DE GESTIÓN DE MERCADOS, LOGÍSTICA Y TIC'S",
+        "direccion": "Calle 52 No. 13 - 65 Bogotá",
+        "zona": "Zona Andina",
+        "departamento": "Distrito capital"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.09186,
+          4.616575
+        ]
+      },
+      "properties": {
+        "nombre": "CENTRO DE GESTIÓN INDUSTRIAL",
+        "direccion": "Calle 15 No. 31 - 42 Bogotá",
+        "zona": "Zona Andina",
+        "departamento": "Distrito capital"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1511111111111,
+          4.62111111111111
+        ]
+      },
+      "properties": {
+        "nombre": "CENTRO DE ACTIVIDAD FÍSICA Y CULTURA",
+        "direccion": "Transv. 78 J No. 41D - 15 Sur Kennedy Bogotá",
+        "zona": "Zona Andina",
+        "departamento": "Distrito capital"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0811111111111,
+          4.61111111111111
+        ]
+      },
+      "properties": {
+        "nombre": "CENTRO DE MANUFACTURAS EN TEXTILES Y CUERO",
+        "direccion": "Calle 15 No. 31 - 42 Bogotá",
+        "zona": "Zona Andina",
+        "departamento": "Distrito capital"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1109,
+          4.59618
+        ]
+      },
+      "properties": {
+        "nombre": "CENTRO DE MATERIALES Y ENSAYOS",
+        "direccion": "Av. 30 No. 17B - 25 Sur Bogotá",
+        "zona": "Zona Andina",
+        "departamento": "Distrito capital"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0611111111111,
+          4.65111111111111
+        ]
+      },
+      "properties": {
+        "nombre": "CENTRO DE SERVICIOS FINANCIEROS",
+        "direccion": "Kra. 13 No. 65 - 10 Bogotá",
+        "zona": "Zona Andina",
+        "departamento": "Distrito capital"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0661111111111,
+          4.64111111111111
+        ]
+      },
+      "properties": {
+        "nombre": "CENTRO DE TECNOLOGÍAS DE TRANSPORTE",
+        "direccion": "Kra. 19 No. 49 - 20 Chapinero Bogotá",
+        "zona": "Zona Andina",
+        "departamento": "Distrito capital"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0936,
+          4.5925
+        ]
+      },
+      "properties": {
+        "nombre": "CENTRO DE TECNOLOGÍAS PARA LA CONSTRUCCIÓN Y LA MADERA",
+        "direccion": "Cra. 18a #2-18 sur, Bogotá",
+        "zona": "Zona Andina",
+        "departamento": "Distrito capital"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0988,
+          4.597
+        ]
+      },
+      "properties": {
+        "nombre": "CENTRO METALMECÁNICO",
+        "direccion": "Carrera 30 No. 17 B - 25 Sur Bogotá",
+        "zona": "Zona Andina",
+        "departamento": "Distrito capital"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0861111111111,
+          4.61111111111111
+        ]
+      },
+      "properties": {
+        "nombre": "CENTRO NACIONAL DE HOTELERÍA, TURISMO Y ALIMENTOS",
+        "direccion": "Kra. 30 No. 15 - 53 Bogotá",
+        "zona": "Zona Andina",
+        "departamento": "Distrito capital"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0918,
+          4.61638
+        ]
+      },
+      "properties": {
+        "nombre": "CENTRO PARA LA INDUSTRIA DE LA COMUNICACIÓN GRÁFICA",
+        "direccion": "Calle 15 No. 31- 42 Bogotá",
+        "zona": "Zona Andina",
+        "departamento": "Distrito capital"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.02979,
+          5.82556
+        ]
+      },
+      "properties": {
+        "nombre": "CENTRO DE DESARROLLO AGROPECUARIO Y AGROINDUSTRIAL",
+        "direccion": "Km. 1 Vía Duitama - Pantano de Vargas Duitama",
+        "zona": "Zona Andina",
+        "departamento": "Boyacá"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.4711111111111,
+          5.97111111111111
+        ]
+      },
+      "properties": {
+        "nombre": "CENTRO DE GESTIÓN ADMINISTRATIVA Y FORTALECIMIENTO EMPRESARIAL",
+        "direccion": "Kra. 3 No. 16 - 02 Moniquirá",
+        "zona": "Zona Andina",
+        "departamento": "Boyacá"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.0211111111111,
+          5.82111111111111
+        ]
+      },
+      "properties": {
+        "nombre": "CENTRO INDUSTRIAL DE MANTENIMIENTO Y MANUFACTURA",
+        "direccion": "Ciudadela Duitama Duitama",
+        "zona": "Zona Andina",
+        "departamento": "Boyacá"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.9211111111111,
+          5.71111111111111
+        ]
+      },
+      "properties": {
+        "nombre": "CENTRO MINERO",
+        "direccion": "Calle 5 No. 1 - 08 Sogamoso",
+        "zona": "Zona Andina",
+        "departamento": "Boyacá"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.5105,
+          5.0331
+        ]
+      },
+      "properties": {
+        "nombre": "CENTRO DE AUTOMATIZACIÓN INDUSTRIAL",
+        "direccion": "Km. 10 Vía al Magdalena Manizales",
+        "zona": "Zona Andina",
+        "departamento": "Caldas"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.4811111111111,
+          5.06111111111111
+        ]
+      },
+      "properties": {
+        "nombre": "CENTRO DE COMERCIO Y SERVICIOS",
+        "direccion": "Km. 10 Vía al Magdalena Manizales",
+        "zona": "Zona Andina",
+        "departamento": "Caldas"
+      }
+    }
+  ]
+}
